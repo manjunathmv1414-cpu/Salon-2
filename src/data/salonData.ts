@@ -1,3 +1,8 @@
+import heroCoverImg from '../assets/images/hero_indian_beauty_cover_1795608646802.jpg';
+import hairEditorialImg from '../assets/images/hair_transformation_editorial_1795608643880.jpg';
+import hairCloseupImg from '../assets/images/hair_texture_closeup_1795608646798.jpg';
+import nailsStudioImg from '../assets/images/nails_manicure_studio_1795608653856.jpg';
+
 export type RoutePath =
   | '/'
   | '/about'
@@ -19,10 +24,10 @@ export type RoutePath =
   | '/terms';
 
 export const IMAGES = {
-  heroCover: '/src/assets/images/hero_indian_beauty_cover_1795608646802.jpg',
-  hairEditorial: '/src/assets/images/hair_transformation_editorial_1795608643880.jpg',
-  hairCloseup: '/src/assets/images/hair_texture_closeup_1795608646798.jpg',
-  nailsStudio: '/src/assets/images/nails_manicure_studio_1795608653856.jpg',
+  heroCover: heroCoverImg,
+  hairEditorial: hairEditorialImg,
+  hairCloseup: hairCloseupImg,
+  nailsStudio: nailsStudioImg,
 } as const;
 
 export const STUDIO_CONTACT = {
